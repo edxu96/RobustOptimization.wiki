@@ -10,10 +10,10 @@ Secondly, construct the following parameters.
 |---|---|---|
 |`mat_a`|matrix A|`num` * `num_x`|
 |`mat_b`|matrix B|`num` * `num_y`|
-|`mat_a_bar`|mean value of matrix A with uncertainty|num * num_x|  
-|`mat_a_hat`|box uncertainty of matrix A with uncertainty|num * num_x|   
-|`mat_b_bar`|mean value of matrix B in constraints with uncertainty|num * num_y|
-|`vec_b_bar`|mean value of vector b in constraints with uncertainty|num * 1|
+|`mat_a_bar`|mean value of matrix A with uncertainty|`num` * `num_x`|  
+|`mat_a_hat`|box uncertainty of matrix A with uncertainty|`num` * `num_x`|   
+|`mat_b_bar`|mean value of matrix B in constraints with uncertainty|`num` * `num_y`|
+|`vec_b_bar`|mean value of vector b in constraints with uncertainty|`num` * 1|
 
 Then, call the function to calculate:
 ```
